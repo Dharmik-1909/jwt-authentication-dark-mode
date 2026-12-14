@@ -1,0 +1,136 @@
+:root {
+    --bg: #0f1420;
+    --card: #1a2133;
+    --text: #e6ebf5;
+    --nav: #0a0e17;
+    --navtext: #aab6d1;
+    --border: #3b4660;
+    --accent: #7c98ff;
+    --btntext: #0b1020;
+    --err: #ff8a8f;
+    --ok: #5fd39a;
+    color-scheme: dark
+}
+
+* {
+    box-sizing: border-box
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.5
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem;
+    background: var(--nav);
+    color: #fff
+}
+
+nav div {
+    display: flex;
+    gap: 1rem;
+    align-items: center
+}
+
+nav a,
+nav .link {
+    color: var(--navtext);
+    text-decoration: none
+}
+
+nav a.active {
+    color: #fff;
+    text-decoration: underline
+}
+
+main {
+    max-width: 26rem;
+    margin: 3rem auto;
+    padding: 0 1rem
+}
+
+form,
+section {
+    background: var(--card);
+    border-top: 4px solid var(--accent);
+    border-radius: 6px;
+    padding: 1.5rem
+}
+
+h1 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    overflow-wrap: anywhere
+}
+
+label {
+    display: block;
+    margin-bottom: 1rem;
+    font-weight: 600
+}
+
+input {
+    display: block;
+    width: 100%;
+    margin-top: .3rem;
+    padding: .6rem;
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    background: var(--card);
+    color: var(--text);
+    font: inherit
+}
+
+button {
+    width: 100%;
+    padding: .7rem;
+    border: 0;
+    border-radius: 4px;
+    background: var(--accent);
+    color: var(--btntext);
+    font: inherit;
+    cursor: pointer
+}
+
+button:disabled {
+    opacity: .6
+}
+
+nav .link {
+    width: auto;
+    padding: 0;
+    background: none;
+    color: var(--navtext)
+}
+
+a {
+    color: var(--accent)
+}
+
+:focus-visible {
+    outline: 3px solid #f2a900;
+    outline-offset: 2px
+}
+
+.error {
+    color: var(--err)
+}
+
+.success {
+    color: var(--ok)
+}
+
+dt {
+    font-weight: 600
+}
+
+dd {
+    margin: 0 0 .8rem;
+    overflow-wrap: anywhere
+}
